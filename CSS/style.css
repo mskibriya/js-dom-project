@@ -1,0 +1,24 @@
+/* All Common CSS Start */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* All Common CSS END */
+#namtaBtn {
+    padding: 15px 30px;
+    background: blueviolet;
+    color: white;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+input {
+    padding: 15px;
+    border: 1px solid tomato;
+    border-radius: 10px;
+}
+
+#result {
+    color: red;
+}
